@@ -12,20 +12,20 @@ Functional requirements describe what the software system should do, while nonfu
 
 ## Requirements Construct
 
-The requirements construct is a specification that describes the structure and content of the requirement statement. It includes templates and syntax rules that ensure the consistency and completeness of the requirements statement.
+The requirements construct is a specification that describes the structure and content of the requirement statement. It includes templates and syntax rules that ensure the consistency and completeness of the requirements stated.
 
 ## Characteristics of individual requirements
 
 According to IEEE 29148-2018, individual requirements should possess the following characteristics:
 
--Correct
--Complete
--Consistent
--Traceable
--Feasible
--Necessary
--Prioritized
--Verifiable
+* Correct
+* Complete
+* Consistent
+* Traceable
+* Feasible
+* Necessary
+* Prioritized
+* Verifiable
 
 ## Requirements language criteria
 
@@ -35,12 +35,13 @@ The requirements language criteria are the attributes of the requirements statem
 
 According to IEEE 29148-2018, requirements should have the following attributes:
 
--Identification
--Source
--Stability
--Priority
--Version
--Status
+* Identification
+* Source
+* Stability
+* Priority
+* Version
+* Status
+
 
 # Sample Requirement Statement
 
@@ -50,15 +51,15 @@ One good original requirement for a gymnastics club website for tracking volunte
 
 ## Characteristics of this individual requirement
 
--Conforming: This requirement uses a syntax template from IEEE 29148-2018 5.2.4 Figure 1 — Examples of functional requirements syntax.
--Correct: The requirement accurately describes the intended function of the software system.
--Complete: The requirement describes all the necessary functions and constraints related to the tracking of volunteer hours.
--Consistent: The requirement is consistent with the overall goal of the project.
--Traceable: The requirement can be traced to the project's overall goal and objectives.
--Feasible: The requirement is achievable with the resources and technology available to the development team.
--Necessary: The requirement is essential to the successful implementation of the software system.
--Prioritized: The requirement has a priority rating that allows for tradeoffs in the face of finite resources.
--Verifiable: The requirement can be verified through testing and inspection.
+* Conforming: This requirement uses a syntax template from IEEE 29148-2018 5.2.4 Figure 1 — Examples of functional requirements syntax.
+* Correct: The requirement accurately describes the intended function of the software system.
+* Complete: The requirement describes all the necessary functions and constraints related to the tracking of volunteer hours.
+* Consistent: The requirement is consistent with the overall goal of the project.
+* Traceable: The requirement can be traced to the project's overall goal and objectives.
+* Feasible: The requirement is achievable with the resources and technology available to the development team.
+* Necessary: The requirement is essential to the successful implementation of the software system.
+* Prioritized: The requirement has a priority rating that allows for tradeoffs in the face of finite resources.
+* Verifiable: The requirement can be verified through testing and inspection.
 
 ## Requirements language criteria
 
