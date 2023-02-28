@@ -89,10 +89,27 @@ User fills out form with event details and submits post
 Post appears on the website for other users to see
 
 # 6. Other Preliminary Life-Cycle Concepts
+
 ## 6.1 Preliminary Acquisition Concept
+The website will be developed by a team of software developers. The development team will work closely with representatives from the FGCU Gymnastics Club to ensure that the website meets the club's needs and requirements. The development team will follow agile development methodologies to ensure that the website is developed efficiently and effectively.
+
 ## 6.2 Preliminary Deployment Concept
+The website will be deployed on a web server. Users will be able to access the website through a web browser on their computer or mobile device. The website will be optimized for different screen sizes and will be compatible with popular web browsers.
+
 ## 6.3 Preliminary Support Concept
+The website will be maintained by the development team. The development team will provide technical support and troubleshooting assistance to users as needed. The development team will also release updates and bug fixes to ensure that the website continues to function properly.
+
 ## 6.4 Preliminary Retirement Concept
+The website will be retired when it is no longer needed or when it becomes obsolete. The development team will work with representatives from the FGCU Gymnastics Club to determine when the website should be retired and what steps should be taken to ensure that user data is properly preserved
+
 # 7. Project Constraints
+
+The following project constraints must be considered during the development of the website:
+
+* Budget: The development of the website must be done within the allocated budget.
+* Timeline: The development of the website must be completed within the given timeline.
+* Technology: The website must be built using appropriate technologies that are compatible with the existing systems of FGCU Gymnastics Club.
+
 # 8. Appendix
 ## 8.1 Acronyms and Abbreviations
+FGCU: Florida Gulf Coast University.
