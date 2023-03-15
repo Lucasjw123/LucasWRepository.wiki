@@ -21,19 +21,19 @@ Stakeholders are individuals or groups that have an interest in the software sys
 ## Identifying stakeholders
 Identifying stakeholders is an important step in requirements elicitation. The following are some ways to go about identifying stakeholders involved with software engineering projects:
 
-Reviewing project documentation: This can include contracts, project charters, and other documents that provide information about the project's goals and objectives.
-Conducting interviews: One-on-one discussions with stakeholders can help to identify their needs, preferences, and expectations for the software system.
-Analyzing the system's environment: This can involve studying the social, cultural, and technical factors that may impact the system and its stakeholders.
-Brainstorming: Bringing together a group of stakeholders to discuss the project can help to identify additional stakeholders and their needs.
+* Reviewing project documentation: This can include contracts, project charters, and other documents that provide information about the project's goals and objectives.
+* Conducting interviews: One-on-one discussions with stakeholders can help to identify their needs, preferences, and expectations for the software system.
+* Analyzing the system's environment: This can involve studying the social, cultural, and technical factors that may impact the system and its stakeholders.
+* Brainstorming: Bringing together a group of stakeholders to discuss the project can help to identify additional stakeholders and their needs.
 
 ## Sources
 The following are sources from which requirements can be elicited in general:
 
-Stakeholders: The needs, preferences, and expectations of stakeholders can be used to define requirements.
-Legacy systems: Existing systems can provide valuable information about what works and what doesn't.
-Regulations: Regulatory requirements must be met by the software system.
-Competitors: Studying the systems used by competitors can help to identify requirements for the new system.
-Industry standards: Standards and best practices can be used to define requirements for the new system.
+* Stakeholders: The needs, preferences, and expectations of stakeholders can be used to define requirements.
+* Legacy systems: Existing systems can provide valuable information about what works and what doesn't.
+* Regulations: Regulatory requirements must be met by the software system.
+* Competitors: Studying the systems used by competitors can help to identify requirements for the new system.
+* Industry standards: Standards and best practices can be used to define requirements for the new system.
 
 ## Other Reading Notes
 Github can be a valuable source of requirements information for software development projects. Issues and pull requests can provide insights into user needs and bugs, and project wikis can document requirements and specifications. Additionally, community forums and discussion boards can provide feedback and suggestions from users and other stakeholders.
